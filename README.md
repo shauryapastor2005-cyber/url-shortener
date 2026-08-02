@@ -13,10 +13,10 @@ A full-stack URL shortener built using **Node.js, Express, MongoDB, React, and D
 ## Contributors
 
 ### Backend
-- @shauryapastor2005-cyber — Designed and implemented the backend using Node.js, Express.js, MongoDB, JWT authentication, Docker, and REST APIs.
+- [Shourya Pastor](https://github.com/shauryapastor2005-cyber) — Designed and implemented the backend using Node.js, Express.js, MongoDB, JWT authentication, Docker, and REST APIs.
 
 ### Frontend
-- @Batman181 — Developed the frontend, including the user interface, React components, routing, and API integration.
+- [Kush Mistry](https://github.com/Batman181) — Developed the frontend, including the user interface, React components, routing, and API integration.
 
 ---
 
