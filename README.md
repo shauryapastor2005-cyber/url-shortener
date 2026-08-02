@@ -2,7 +2,7 @@
 
 A full-stack URL shortener built using **Node.js, Express, MongoDB, React, and Docker**. The application allows users to generate compact Base62-encoded short URLs, create custom aliases, configure link expiration, and view click analytics through a simple web interface.
 
-**Live Application:** https://url-shortener-3v52pt8eq-invariant1.vercel.app/
+**Live Application:** https://url-shortener-kappa-lake.vercel.app/
 
 **Backend API:** https://url-shortener-backend-fhbx.onrender.com
 
