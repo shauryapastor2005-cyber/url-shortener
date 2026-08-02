@@ -14,6 +14,9 @@ app.use(
 );
 
 app.use(express.json({ limit: "10kb" }));
+app.get("/", (req, res) => {
+  res.send("url snip is running");
+});
 app.use(router);
 
 app.use((err, req, res, next) => {
